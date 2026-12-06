@@ -9,3 +9,4 @@ projects/*/render/
 *.mov
 *.mp4
 node_modules/
+.venv/
