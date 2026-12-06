@@ -1,0 +1,11 @@
+# Footage & renders are large/private – keep local, never commit
+raw-footage/*
+!raw-footage/.gitkeep
+exports/*
+!exports/.gitkeep
+projects/*/footage/
+projects/*/render/
+*.MOV
+*.mov
+*.mp4
+node_modules/

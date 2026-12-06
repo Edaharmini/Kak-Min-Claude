@@ -1,0 +1,11 @@
+{
+  "_note": "Token kongsi untuk semua template. Nilai null = belum dibekal; guna placeholder berlabel. JANGAN isi dengan tekaan.",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "container": "mp4", "video": "h264", "audio": "aac"},
+  "colors": {"primary": null, "secondary": null, "accent": null, "text": null, "background": null},
+  "fonts": {"headline": null, "body": null, "caption": null},
+  "logo": {"file": null, "placeholder": "PLACEHOLDER-LOGO"},
+  "safeZone": {"top": 120, "bottom": 150, "left": 60, "right": 120},
+  "motion": {"easeIn": "power2.out", "easeOut": "power2.in", "duration": [0.2, 0.5]},
+  "audio": {"targetLUFS": -14, "truePeakDb": -1, "musicDuckDb": [-18, -24]},
+  "language": "ms-MY"
+}
