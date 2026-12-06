@@ -34,3 +34,15 @@ Audio: cadang tanpa muzik (ambien dibersihkan ringan) KECUALI anda bekal muzik b
 3. "Katalog": tiada fail katalog dalam folder ini — ada katalog produk lain? Saya guna dokumen Hydra sedia ada.
 4. Logo, warna, font, muzik: masih placeholder (belum dibekal).
 5. CTA: saluran beli yang betul; ayat mitos #7 disahkan?
+
+## Kad bukti di hujung (diluluskan secara lisan: "masukkan je")
+Kad kecil ~2s sebelum end card. Semua bertanda [SAHKAN] perlu disahkan sebelum render akhir.
+| Video | Kad bukti |
+|---|---|
+| #02 | Laporan SPF (in vitro; sampel "Hydra Cream") [SAHKAN nama produk & tarikh] |
+| #03 | Sijil Halal [SAHKAN tarikh sah laku] |
+| #05 | Ingredient: Vitamin E + Iron Oxides |
+| #06 | Sumber jurnal 2025 (n=20), bahasa "dalam kajian…" |
+| #08 | Ingredient: Iron Oxides |
+| #10 | Sijil Halal + saluran beli [SAHKAN] |
+Status storyboard masih 04: kelulusan keseluruhan belum diberi.
