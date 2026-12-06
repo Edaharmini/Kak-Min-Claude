@@ -10,3 +10,6 @@ projects/*/render/
 *.mp4
 node_modules/
 .venv/
+projects/*/preview/
+projects/*/composition/*/.hyperframes/
+projects/*/docs-pages/*.jpg
