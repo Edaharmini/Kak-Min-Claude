@@ -1,0 +1,22 @@
+# Hydra Fresh Tinted Moisturiser SPF50+ PA++++ – fakta disahkan daripada dokumen
+
+Sumber: OVERVIEW HYDRA FRESH PDF, SUPPORT DOCUMENT MIHAS PDF, jurnal 2025.
+
+## Ingredient / fungsi (hanya yang tertulis dalam dokumen)
+- Vitamin E (bahan promosi: "helps protect delicate skin, extremely hydrating")
+- Iron Oxides (formulasi tinted; sokongan perlindungan cahaya nampak)
+- SPF50+ PA++++ Broad Spectrum
+- Fungsi: Protect / Hydrate / Support / Enhance
+- BELUM ADA: senarai INCI penuh. Minta label atau dokumen NPRA. Jangan reka.
+
+## Sijil & bukti (semak sebelum guna dalam video)
+| Bukti | Nota | [SAHKAN] |
+|---|---|---|
+| Sijil Pengesahan Halal Malaysia | Senarai produk termasuk Hydra Fresh Tinted Moisturiser | Tarikh sah laku |
+| Laporan SPF (DAISO, in vitro) | Sampel "Hydra Cream", SPF ~61 | Nama produk, tarikh ujian |
+| Dermatologically tested (CTMA) | "CHARMS Hydra Fresh Cream", patch test 21 hari, hypoallergenic, Dis 2015 | Formula sama, tarikh lama |
+| Malaysia Book of Records | Skincare pertama terbit dalam JHPR (27 Dis 2023 / 30 Okt 2024) | Pengiktirafan jenama |
+| DNA halal JHPR 2023 | Tiada amplifikasi DNA babi (7 produk) | Hydra Fresh termasuk? |
+| Jurnal JDSCT 2025 | n=20, +3.23% cerah, -5.75% kemerahan; TPC moisturizer 324.14 mg GAE/g | Moisturizer = Hydra Fresh? |
+| RISE 2023 Gold | Kit skin tone improvement (bukan Hydra sahaja) | - |
+| Bancian 235 wanita (99% / 80%) | Dalam deck | Kaedah & masa |
