@@ -107,7 +107,7 @@ def video(src, dur, trim=0, track=0, cid="vid", start=0):
 def v1():
     D = 18.5
     h = head(D, "CHARMS - Tutup Cela")
-    h += '<div id="vframe">' + video("demo-aplikasi-18s.mp4", 14.5) + '</div>\n'
+    h += '<div id="vframe">' + video("demo-aplikasi-18s-lembut.mp4", 14.5) + '</div>\n'
     h += PANEL.format(d=D) + BRAND.format(d=14.1) + HALAL.format(d=14.1)
     h += tag(1, 0.2, 2.0, "SEBELUM")
     h += tag(2, 8.6, 5.4, "SELEPAS", gold=True)
@@ -120,7 +120,7 @@ def v1():
     h += END(14.1, D - 14.1)
     js = "tl.fromTo('#vid',{scale:1.0},{scale:1.08,duration:14.5,ease:'none'},0);"
     h += tail(js, 14.1, D - 14.1)
-    return h, D, ["02-pink-boxes-flatlay.jpg"], ["demo-aplikasi-18s.mp4"]
+    return h, D, ["02-pink-boxes-flatlay.jpg"], ["demo-aplikasi-18s-lembut.mp4"]
 
 # ---------------- V2: 3 BAHAN UTAMA ----------------
 def v2():
@@ -153,7 +153,7 @@ def v3():
     D = 19.0
     h = head(D, "CHARMS - Shade & Tawaran")
     f = '<div id="vframe">\n'
-    f += video("demo-aplikasi-18s.mp4", 4.0, 10.0, 0, "vid", 0)
+    f += video("demo-aplikasi-18s-lembut.mp4", 4.0, 10.0, 0, "vid", 0)
     f += '<img id="im1" class="clip fit" src="assets/01-angel-edition-4-shade.jpg" data-start="3.9" data-duration="4.3" data-track-index="0" alt=""/>\n'
     f += '<img id="im2" class="clip fit" src="assets/08-swatch-4-shades-hand.jpg" data-start="8.1" data-duration="3.4" data-track-index="0" alt=""/>\n'
     f += video("produk-tangan-4s.mp4", 3.6, 0.5, 0, "vid2", 11.4)
@@ -169,7 +169,7 @@ def v3():
           "tl.fromTo('#im2',{scale:1.0},{scale:1.08,duration:3.4,ease:'none'},8.1);"
           "tl.fromTo('#vid2',{scale:1.0},{scale:1.06,duration:3.6,ease:'none'},11.4);")
     h += tail(js, 15.0, D - 15.0)
-    return h, D, ["01-angel-edition-4-shade.jpg","08-swatch-4-shades-hand.jpg","02-pink-boxes-flatlay.jpg"], ["demo-aplikasi-18s.mp4","produk-tangan-4s.mp4"]
+    return h, D, ["01-angel-edition-4-shade.jpg","08-swatch-4-shades-hand.jpg","02-pink-boxes-flatlay.jpg"], ["demo-aplikasi-18s-lembut.mp4","produk-tangan-4s.mp4"]
 
 for name, fn in [("v1-tutup-cela", v1), ("v2-3-bahan-utama", v2), ("v3-shade-tawaran", v3)]:
     html, D, imgs, vids = fn()

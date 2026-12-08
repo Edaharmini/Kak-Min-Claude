@@ -42,3 +42,4 @@ Talc, Microcrystalline Wax, Hydrolyzed Candelilla Wax, Beeswax, Butyrospermum Pa
 ## Muzik & logo halal (arahan pengguna: muzik ikut syarat TikTok)
 - Muzik: `brand/charms/audio/bgm-original.m4a` — muzik asal yang dijana sendiri (`tools/make_music.py`), tiada sampel/lesen pihak ketiga. Model MusicGen tempatan berlesen bukan-komersial → jangan guna untuk iklan. Untuk akaun perniagaan TikTok, boleh juga ganti dengan lagu dari Commercial Music Library dalam apl.
 - Logo halal JAKIM: `brand/charms/images/10-logo-halal-jakim-crop.png` (dipotong daripada pek produk; MS 2200:2008). Mesti ada pada semua video.
+- Klip demo muka: guna `demo-aplikasi-18s-lembut.mp4` (kulit dilembutkan sedikit atas permintaan pengguna — jeragat di pipi; tepi tudung/cermin mata kekal). Asal kekal dalam `demo-aplikasi-18s.mp4`.
