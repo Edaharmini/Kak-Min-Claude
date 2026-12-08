@@ -7,26 +7,26 @@ P = f'{ROOT}/projects/hydra-10x10s'
 SRC = {'1': f'{P}/footage/IMG_0601.MOV', '2': f'{P}/footage/IMG_0602.MOV', '4': f'{P}/footage/IMG_0604.MOV'}
 GSAP = f'{ROOT}/node_modules/hyperframes/dist/vendor/npm/gsap@3.15.0/dist/gsap.min.js'
 CROPS = f'{P}/docs-pages/crops'
-HOLD = 1.8
+HOLD = 2.6
 # segments: (clip, start, end). hook=(text,end). caps=[(text,s,e)]. proof=(kind,payload,s,e). endcard=(s) ; cta flag
 V = {
- 1: dict(seg=[('2',0,8)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Melembapkan',2.6,4.4),('Melindungi',4.4,6.2),('Menyerikan',6.2,7.9)]),
+ 1: dict(seg=[('2',0,7.2)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Melembapkan',2.6,4.2),('Melindungi',4.2,5.7),('Menyerikan',5.7,7.1)]),
  2: dict(seg=[('1',0,7)], hook=('SPF50+<br>PA++++',2.6), caps=[('Perlindungan UV harian',2.6,4.9)],
          proof=('img','spf.jpg','Laporan SPF (in vitro) [SAHKAN]',5.0,7.0)),
- 3: dict(seg=[('4',0,8)], hook=('Halal.<br>Dari Malaysia.',2.6), caps=[('Hydra Fresh daripada CHARMS',2.6,5.8)],
-         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',6.0,8.0)),
- 4: dict(seg=[('1',0,3),('4',3,8)], hook=('Rutin pagi?<br>Ringkaskan.',2.6), caps=[('Kurang langkah',2.6,4.2),('Sapukan 2 jari',4.2,6.0),('untuk wajah & leher',6.0,7.9)]),
- 5: dict(seg=[('2',1,8.5)], hook=('Berwarna. Tapi<br>lebih dari itu.',2.6), caps=[('Melembapkan • Melindungi • Menyerikan',2.6,5.4)],
-         proof=('text',['Aloe Vera organik','Minyak zaitun','Vitamin E','Ferum oksida (iron oxides)'],'Bahan (label produk)',5.6,7.5)),
- 6: dict(seg=[('4',0,4),('2',4,8)], hook=('Ringkaskan<br>rutin anda.',2.6), caps=[('Bukan sainsnya.',2.6,5.4)],
-         proof=('text',['Dalam kajian 20 sukarelawan, tona kulit dilaporkan lebih cerah 3.23% dan kemerahan turun 5.75% (set produk CHARMS).'],'Sumber: J. Dermatologic Sci. &amp; Cosmetic Tech. 2025',5.6,8.0)),
+ 3: dict(seg=[('4',0,7.2)], hook=('Halal.<br>Dari Malaysia.',2.6), caps=[('Hydra Fresh daripada CHARMS',2.6,4.8)],
+         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',4.9,7.2)),
+ 4: dict(seg=[('1',0,3),('4',3,7.2)], hook=('Rutin pagi?<br>Ringkaskan.',2.6), caps=[('Kurang langkah',2.6,4.2),('Sapukan 2 jari',4.2,5.6),('untuk wajah & leher',5.6,7.1)]),
+ 5: dict(seg=[('2',1,8.2)], hook=('Berwarna. Tapi<br>lebih dari itu.',2.6), caps=[('Melembapkan • Melindungi • Menyerikan',2.6,5.2)],
+         proof=('text',['Aloe Vera organik','Minyak zaitun','Vitamin E','Ferum oksida (iron oxides)'],'Bahan (label produk)',5.3,7.2)),
+ 6: dict(seg=[('4',0,4),('2',4,7.2)], hook=('Ringkaskan<br>rutin anda.',2.6), caps=[('Bukan sainsnya.',2.6,5.0)],
+         proof=('text',['Dalam kajian 20 sukarelawan, tona kulit dilaporkan lebih cerah 3.23% dan kemerahan turun 5.75% (set produk CHARMS).'],'Sumber: J. Dermatologic Sci. &amp; Cosmetic Tech. 2025',5.2,7.2)),
  7: dict(seg=[('1',0,7)], hook=('Sunscreen hanya<br>untuk pantai?',2.8), caps=[('Gunakan setiap hari',2.8,4.3),('Bukan bila panas je',4.3,5.6),('Sapu semula tiap 2–3 jam',5.6,6.9)]),
- 8: dict(seg=[('2',0,8)], hook=('Ferum oksida<br>dalam formula',2.8), caps=[('Sokongan perlindungan daripada cahaya nampak',2.8,5.7)],
-         proof=('text',['Ferum oksida (iron oxides)','dalam formulasi berwarna menyokong perlindungan daripada cahaya nampak'],'Bahan',5.9,8.0)),
- 9: dict(seg=[('1',0.2,1.3),('2',1.0,2.1),('4',0.5,1.6),('1',2.5,3.6),('2',4.0,5.1),('4',3.0,4.1),('1',5.0,6.1)],
-         hook=('Hydra<br>Fresh',2.4), caps=[('SPF50+ PA++++',2.4,4.6),('Melembapkan • Melindungi • Menyerikan',4.6,7.5)]),
+ 8: dict(seg=[('2',0,7.2)], hook=('Ferum oksida<br>dalam formula',2.8), caps=[('Sokongan perlindungan daripada cahaya nampak',2.8,5.4)],
+         proof=('text',['Ferum oksida (iron oxides)','dalam formulasi berwarna menyokong perlindungan daripada cahaya nampak'],'Bahan',5.6,7.2)),
+ 9: dict(seg=[('1',0.2,1.4),('2',1.0,2.2),('4',0.5,1.7),('1',2.5,3.7),('2',4.0,5.2),('4',3.0,4.2)],
+         hook=('Hydra<br>Fresh',2.4), caps=[('SPF50+ PA++++',2.4,4.6),('Melembapkan • Melindungi • Menyerikan',4.6,7.1)]),
  10: dict(seg=[('4',0,7)], hook=('Cari<br>Hydra Fresh',2.6), caps=[('Berwarna • SPF50+ PA++++',2.6,5.4)],
-         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',5.6,7.0), cta=True, hold=2.6),
+         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',5.6,7.0)),
 }
 def sh(*a): subprocess.run(a, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 def build_base(n, d, out):
@@ -58,7 +58,7 @@ def page(n, d, T):
         else: body='<div class="ptxt">'+''.join(f'<p>{x}</p>' for x in payload)+'</div>'
         els.append(f'<div id="proof" class="clip pf" data-start="{s}" data-duration="{round(e-s,2)}" data-track-index="3"><div class="card" id="proofcard"><div class="ph">BUKTI</div>{body}<div class="pl">{label}</div></div></div>')
         js.append(f'tl.fromTo("#proofcard",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{s});tl.to("#proofcard",{{opacity:0,duration:0.15,ease:"power1.in"}},{round(e-0.17,2)});')
-    cta = '<div class="cta"><b>SALE ONZZZ!</b><br>Check harga di link dekat bawah<br>Jom join LIVE Kak Min</div>' if d.get('cta') else ''
+    cta = '<div class="cta"><b>SALE ONZZZ!</b><br>Check harga di link dekat bawah<br>Jom join LIVE Kak Min</div>' 
     els.append(f'<div id="end" class="clip en" data-start="{endstart}" data-duration="{round(T-endstart,2)}" data-track-index="4"><div class="scrim" id="endscrim"></div><div class="endbox" id="endbox"><img class="hj" src="assets/hydra.jpg" alt="CHARMS Hydra Fresh Tinted Moisturiser"><div class="tag">Hydra Fresh Tinted Moisturiser<br>SPF50+ PA++++</div>{cta}</div></div>')
     js.append(f'tl.fromTo("#endscrim",{{opacity:0}},{{opacity:1,duration:0.3,ease:"power1.out"}},{endstart});tl.fromTo("#endbox",{{opacity:0,y:24}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{round(endstart+0.1,2)});')
     js.append(f'tl.fromTo("#basewrap",{{scale:1}},{{scale:1.06,duration:{T},ease:"none"}},0);')
