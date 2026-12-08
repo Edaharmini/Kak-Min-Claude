@@ -1,9 +1,9 @@
 {
   "project": "hydra-10x10s",
   "template": "B",
-  "status": 9,
-  "label": "Final rendering completed",
-  "approved_for_final": true,
+  "status": 6,
+  "label": "Preview ready",
+  "approved_for_final": false,
   "history": [
     {
       "status": 1,
@@ -32,6 +32,14 @@
     {
       "status": 9,
       "at": "2026-12-08T03:01:15Z"
+    },
+    {
+      "status": 7,
+      "at": "2026-12-08T03:53:54Z"
+    },
+    {
+      "status": 6,
+      "at": "2026-12-08T03:55:55Z"
     }
   ]
 }

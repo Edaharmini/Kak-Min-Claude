@@ -20,3 +20,10 @@ Sumber: OVERVIEW HYDRA FRESH PDF, SUPPORT DOCUMENT MIHAS PDF, jurnal 2025.
 | Jurnal JDSCT 2025 | n=20, +3.23% cerah, -5.75% kemerahan; TPC moisturizer 324.14 mg GAE/g | Moisturizer = Hydra Fresh? |
 | RISE 2023 Gold | Kit skin tone improvement (bukan Hydra sahaja) | - |
 | Bancian 235 wanita (99% / 80%) | Dalam deck | Kaedah & masa |
+
+## Tambahan daripada poster "Sunscreen Tips" (IMG_0512, diberi pengasas, 8 Dis)
+Label produk dalam poster (botol pam, label kuning): "Hydra Fresh Tinted Moisturiser – Skin Refining | With SPF50+ PA++++ – Infused with Organic Aloe Vera, Olive Oil & Vitamin E – Protect | Nourish | Hydrate – 30 g".
+- Ingredient disahkan daripada label: Organic Aloe Vera, Olive Oil, Vitamin E (+ Iron Oxides daripada deck).
+- Tip guna: gunakan setiap hari, bukan bila panas je; pilih SPF50+ PA++++; sapukan secukupnya, 2 jari untuk wajah & leher; reapply setiap 2-3 jam jika beraktiviti luar.
+- Elak frasa "perlindungan maksimum" (dakwaan mutlak); guna "perlindungan UV harian".
+- [SAHKAN] Poster tunjuk botol pam, footage video tunjuk balang bertutup emas. Dua pek yang berbeza? Label poster guna "Protect | Nourish | Hydrate"; deck guna "Protect, Hydrate, Enhance".
