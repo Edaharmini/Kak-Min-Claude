@@ -44,3 +44,4 @@ Talc, Microcrystalline Wax, Hydrolyzed Candelilla Wax, Beeswax, Butyrospermum Pa
 - Logo halal JAKIM: `brand/charms/images/10-logo-halal-jakim-crop.png` (dipotong daripada pek produk; MS 2200:2008). Mesti ada pada semua video.
 - Klip demo muka: guna `demo-aplikasi-18s-lembut.mp4` (kulit dilembutkan sedikit atas permintaan pengguna — jeragat di pipi; tepi tudung/cermin mata kekal). Asal kekal dalam `demo-aplikasi-18s.mp4`.
 - Klip muka terkini: `demo-aplikasi-18s-bersih.mp4` = klip "lembut" + tompok merah kecil (jeragat pipi, jerawat dagu) dikesan automatik per frame dan diganti warna kulit sekeliling (`tools/soften_blemish.py`, numpy sahaja). Dipakai oleh V1 & V3.
+- Jerawat dagu sengaja dikekalkan 2 saat pertama (shot "Sebelum"), lenyap perlahan 2.0–2.5s.

@@ -14,7 +14,7 @@ def box(a,r):
         a=((np.take(c,range(k,k+n),axis=ax)-np.take(c,range(0,n),axis=ax))/k).astype(np.float32)
     return a
 
-def process(fr):
+def process(fr, n=10**9):
     f=fr.astype(np.float32)
     # work at half res
     h=f[::2,::2]
@@ -29,6 +29,10 @@ def process(fr):
     m=np.clip(box(core,2)*1.5,0,1)               # feathered blend mask
     core=np.kron(core,np.ones((2,2),np.float32))[:H,:W]
     m=np.kron(m,np.ones((2,2),np.float32))[:H,:W]
+    # keep the chin pimple for the 'before' shot (first 2 s), then fade it out over 0.5 s
+    w=min(1.0,max(0.0,(n-60)/15.0))
+    for arr in (core,m):
+        arr[1150:1400,360:620]*=w
     keep=1-core                                   # fill spot with surrounding skin only (spot pixels excluded)
     num=box(f*keep[...,None],16); den=np.maximum(box(keep,16),1e-3)
     sm=num/den[...,None]
@@ -42,7 +46,7 @@ if __name__=='__main__':
         from PIL import Image
         for t in tests:
             raw=subprocess.run(['ffmpeg','-v','error','-ss',str(t),'-i',src,'-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout
-            fr=np.frombuffer(raw,np.uint8).reshape(H,W,3); o,m=process(fr)
+            fr=np.frombuffer(raw,np.uint8).reshape(H,W,3); o,m=process(fr, int(t*30))
             box_=(0,500,700,1300)
             a=Image.fromarray(fr).crop(box_); b=Image.fromarray(o).crop(box_)
             mm=Image.fromarray((m*255).astype(np.uint8)).convert('RGB').crop(box_)
@@ -54,5 +58,5 @@ if __name__=='__main__':
     while True:
         b=rd.stdout.read(W*H*3)
         if len(b)<W*H*3: break
-        o,_=process(np.frombuffer(b,np.uint8).reshape(H,W,3)); wr.stdin.write(o.tobytes()); n+=1
+        o,_=process(np.frombuffer(b,np.uint8).reshape(H,W,3), n); wr.stdin.write(o.tobytes()); n+=1
     wr.stdin.close(); wr.wait(); print('frames',n)
