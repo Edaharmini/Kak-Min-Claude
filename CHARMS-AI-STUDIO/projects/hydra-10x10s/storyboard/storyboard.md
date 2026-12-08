@@ -14,7 +14,7 @@ Semua HEVC 1080p diputar -90° → 9:16; VFR, akan ditukar CFR 30. Tiada muka pe
 ## 10 video
 | # | Hook (0–3s) | Klip & potongan | Kapsyen | End card |
 |---|---|---|---|---|
-| 1 | "1 produk. 3 fungsi." | 0602 0.0–8.0 | Hydrate → Protect → Enhance (muncul bergilir) | PLACEHOLDER-LOGO |
+| 1 | "1 produk. 3 fungsi." | 0602 0.0–8.0 | Melembapkan → Melindungi → Menyerikan (muncul bergilir) | PLACEHOLDER-LOGO |
 | 2 | "SPF50+ PA++++" | 0601 0.0–7.0 | Perlindungan harian | logo |
 | 3 | "Halal. Dari Malaysia." | 0604 0.0–8.0 | Hydra Fresh by CHARMS | logo |
 | 4 | "Rutin pagi? Ringkaskan." | 0601 0–3 + 0604 3–8 | Kurang langkah, lebih fungsi | logo |

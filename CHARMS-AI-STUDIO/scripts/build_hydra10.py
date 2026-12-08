@@ -10,7 +10,7 @@ CROPS = f'{P}/docs-pages/crops'
 HOLD = 1.8
 # segments: (clip, start, end). hook=(text,end). caps=[(text,s,e)]. proof=(kind,payload,s,e). endcard=(s) ; cta flag
 V = {
- 1: dict(seg=[('2',0,8)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Hydrate',2.6,4.4),('Protect',4.4,6.2),('Enhance',6.2,7.9)]),
+ 1: dict(seg=[('2',0,8)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Melembapkan',2.6,4.4),('Melindungi',4.4,6.2),('Menyerikan',6.2,7.9)]),
  2: dict(seg=[('1',0,7)], hook=('SPF50+<br>PA++++',2.6), caps=[('Perlindungan UV harian',2.6,4.9)],
          proof=('img','spf.jpg','Laporan SPF (in vitro) [SAHKAN]',5.0,7.0)),
  3: dict(seg=[('4',0,8)], hook=('Halal.<br>Dari Malaysia.',2.6), caps=[('Hydra Fresh by CHARMS',2.6,5.8)],
