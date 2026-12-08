@@ -30,7 +30,7 @@ Talc, Microcrystalline Wax, Hydrolyzed Candelilla Wax, Beeswax, Butyrospermum Pa
 ## Arahan kandungan daripada pengguna
 - **Fokus: TUTUP CELA.** Jangan sebut / jangan jadikan fokus "jeragat" / "memudarkan jeragat" (copy asal poster ada, tapi pengguna minta ditutup/dielak).
 - Jangan buat tuntutan perubatan (merawat, menghilangkan, memudarkan). Guna bahasa kosmetik: "membantu menutup cela", "nampak segar", "melembapkan".
-- **CTA tetap:** "Jom Grab sekarang" · "Beli 2 harga lagi jimat" · "Jom Join Live".
+- **CTA tetap:** "Jom Grab sekarang" · "Beli lebih, jimat lebih (dahulu "Beli 2 harga lagi jimat"; harga berbeza mengikut akaun, jangan letak harga)" · "Jom Join Live".
 - Video 9:16 (1080×1920), 30fps, dibina dengan HyperFrames dalam `videos/`.
 
 ## Produk lain dalam gambar (BUKAN fokus video ini)
