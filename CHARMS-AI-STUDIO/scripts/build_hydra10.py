@@ -98,6 +98,11 @@ if __name__ == '__main__':
         shutil.copy(GSAP, f'{out}/assets/gsap.min.js')
         for f in ('spf.jpg','halal.jpg'): shutil.copy(f'{CROPS}/{f}', f'{out}/assets/{f}')
         T = round(sum(b-a for _,a,b in d['seg'])+d.get('hold',HOLD),2) if os.environ.get('PAGES_ONLY') else build_base(n, d, out)
-        open(f'{out}/index.html','w').write(page(n, d, T))
+        h = page(n, d, T)
+        if os.environ.get('FINAL'):
+            import re
+            h = re.sub(r'\s*\[SAHKAN[^\]]*\]', '', h)
+            h = re.sub(r'<div class="cta">.*?</div>', '', h)
+        open(f'{out}/index.html','w').write(h)
         json.dump({'name':f'hydra-v{n:02d}','private':True}, open(f'{out}/package.json','w'))
         print(f'v{n:02d} T={T}s')
