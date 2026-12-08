@@ -27,3 +27,6 @@ Label produk dalam poster (botol pam, label kuning): "Hydra Fresh Tinted Moistur
 - Tip guna: gunakan setiap hari, bukan bila panas je; pilih SPF50+ PA++++; sapukan secukupnya, 2 jari untuk wajah & leher; reapply setiap 2-3 jam jika beraktiviti luar.
 - Elak frasa "perlindungan maksimum" (dakwaan mutlak); guna "perlindungan UV harian".
 - [SAHKAN] Poster tunjuk botol pam, footage video tunjuk balang bertutup emas. Dua pek yang berbeza? Label poster guna "Protect | Nourish | Hydrate"; deck guna "Protect, Hydrate, Enhance".
+
+## Nota pek (disahkan pengasas)
+- Botol pump putih (poster Sunscreen Tips / IMG_0512) = pek LAMA. Hydra Fresh baru = balang (jar). Bahan Aloe Vera organik & Minyak zaitun datang daripada label pek lama: [SAHKAN] untuk formula baru.
