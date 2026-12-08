@@ -29,4 +29,4 @@ Label produk dalam poster (botol pam, label kuning): "Hydra Fresh Tinted Moistur
 - [SAHKAN] Poster tunjuk botol pam, footage video tunjuk balang bertutup emas. Dua pek yang berbeza? Label poster guna "Protect | Nourish | Hydrate"; deck guna "Protect, Hydrate, Enhance".
 
 ## Nota pek (disahkan pengasas)
-- Botol pump putih (poster Sunscreen Tips / IMG_0512) = pek LAMA. Hydra Fresh baru = balang (jar). Bahan Aloe Vera organik & Minyak zaitun datang daripada label pek lama: [SAHKAN] untuk formula baru.
+- Botol pump putih (poster Sunscreen Tips / IMG_0512) = pek LAMA. Hydra Fresh baru = balang (jar). Bahan Aloe Vera organik, Minyak zaitun, Vitamin E disahkan pengasas ADA dalam formula Hydra Fresh (balang).

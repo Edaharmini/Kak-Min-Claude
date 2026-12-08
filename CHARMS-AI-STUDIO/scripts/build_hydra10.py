@@ -16,8 +16,8 @@ V = {
  3: dict(seg=[('4',0,7.2)], hook=('Halal.<br>Dari Malaysia.',2.6), caps=[('Hydra Fresh daripada CHARMS',2.6,4.8)],
          proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',4.9,7.2)),
  4: dict(seg=[('1',0,3),('4',3,7.2)], hook=('Rutin pagi?<br>Ringkaskan.',2.6), caps=[('Kurang langkah',2.6,4.2),('Sapukan 2 jari',4.2,5.6),('untuk wajah & leher',5.6,7.1)]),
- 5: dict(seg=[('2',1,8.2)], hook=('Berwarna. Tapi<br>lebih dari itu.',2.6), caps=[('Melembapkan • Melindungi • Menyerikan',2.6,5.2)],
-         proof=('text',['Aloe Vera organik','Minyak zaitun','Vitamin E','Ferum oksida (iron oxides)'],'Bahan (label produk)',5.3,7.2)),
+ 5: dict(seg=[('2',1,8.2)], hook=('Berwarna. Tapi<br>lebih dari itu.',2.6), caps=[],
+         proof=('text',['Aloe Vera organik<span class="sb">membantu melembapkan kulit</span>','Minyak zaitun<span class="sb">membantu melembutkan kulit</span>','Vitamin E<span class="sb">antioksidan, membantu melindungi kulit</span>','Ferum oksida<span class="sb">warna tinted &amp; sokongan perlindungan cahaya nampak</span>'],'Bahan dalam Hydra Fresh',2.8,7.2)),
  6: dict(seg=[('4',0,4),('2',4,7.2)], hook=('Ringkaskan<br>rutin anda.',2.6), caps=[('Bukan sainsnya.',2.6,5.0)],
          proof=('text',['Dalam kajian 20 sukarelawan, tona kulit dilaporkan lebih cerah 3.23% dan kemerahan turun 5.75% (set produk CHARMS).'],'Sumber: J. Dermatologic Sci. &amp; Cosmetic Tech. 2025',5.2,7.2)),
  7: dict(seg=[('1',0,7)], hook=('Sunscreen hanya<br>untuk pantai?',2.8), caps=[('Gunakan setiap hari',2.8,4.3),('Bukan bila panas je',4.3,5.6),('Sapu semula tiap 2–3 jam',5.6,6.9)]),
@@ -74,7 +74,7 @@ def page(n, d, T):
 .card{background:#fff;border-radius:26px;padding:22px 26px;color:#1c1b19;text-align:center}
 .ph{font-weight:800;font-size:28px;letter-spacing:.2em;color:#555;margin-bottom:12px}
 .card img{display:block;width:100%;height:560px;object-fit:contain;background:#faf8f3}
-.ptxt{min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:14px}.ptxt p{font-weight:700;font-size:44px;line-height:1.2}
+.ptxt{min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:14px}.ptxt p{font-weight:700;font-size:42px;line-height:1.15}.ptxt .sb{display:block;font-weight:400;font-size:28px;line-height:1.25;opacity:.85}
 .pl{font-weight:600;font-size:32px;margin-top:14px;line-height:1.25}
 .en{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .scrim{position:absolute;left:0;top:0;width:1080px;height:1920px;background:rgba(24,20,14,.66)}
