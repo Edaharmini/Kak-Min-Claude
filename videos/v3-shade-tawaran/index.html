@@ -28,8 +28,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);fon
 .num{position:absolute;left:120px;top:1000px;width:120px;height:120px;border-radius:60px;background:var(--gold);color:#fff;font-weight:700;font-size:60px;text-align:center;line-height:120px}
 .chips{position:absolute;left:60px;top:1130px;display:flex;gap:16px}
 .chip{padding:14px 26px;border-radius:40px;background:rgba(251,241,222,.95);font-weight:600;font-size:28px;color:var(--brown)}
+.halal{position:absolute;right:150px;top:990px;width:136px;height:136px;border-radius:68px;background:#fff;box-shadow:0 6px 18px rgba(59,42,26,.3);z-index:5}
+.halal img{position:absolute;left:8px;top:8px;width:120px;height:120px}
+#end .halal{top:240px;z-index:3}
 #end{position:absolute;inset:0;z-index:20;background:linear-gradient(180deg,#F7C9D0,#F3DDB4 55%,#E3B65C)}
-#end img{position:absolute;left:0;top:220px;width:1080px;height:400px;object-fit:cover}
+#end > img{position:absolute;left:0;top:220px;width:1080px;height:400px;object-fit:cover}
 #end .e1{position:absolute;left:0;width:1080px;top:650px;text-align:center;font-weight:700;font-size:86px;line-height:1.05;color:var(--brown)}
 #end .e2{position:absolute;left:150px;width:780px;top:880px;text-align:center;padding:22px 0;border-radius:60px;background:var(--brown);color:#fff;font-weight:700;font-size:44px}
 #end .e3{position:absolute;left:190px;width:700px;top:1030px;text-align:center;padding:24px 0;border-radius:70px;background:var(--gold);color:#fff;font-weight:700;font-size:54px;letter-spacing:.04em;border:6px solid #fff}
@@ -38,6 +41,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);fon
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="19.0" data-width="1080" data-height="1920">
+<audio id="bgm" src="assets/bgm.m4a" data-start="0" data-duration="19.0" data-track-index="9" data-volume="0.55" data-fade-out="1.5"></audio>
 <div id="vframe">
 <video id="vid" class="clip" src="assets/demo-aplikasi-18s.mp4" data-start="0" data-duration="4.0" data-media-start="10.0" data-track-index="0" muted playsinline></video>
 <img id="im1" class="clip fit" src="assets/01-angel-edition-4-shade.jpg" data-start="3.9" data-duration="4.3" data-track-index="0" alt=""/>
@@ -46,12 +50,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);fon
 </div>
 <div id="panel" class="clip" data-start="0" data-duration="19.0" data-track-index="1"></div>
 <div class="brand clip" id="brand" data-start="0" data-duration="15.0" data-track-index="1">CHARMS<small>Angel Edition</small></div>
+<div class="halal clip" id="halal" data-start="0" data-duration="15.0" data-track-index="1"><img src="assets/10-logo-halal-jakim-crop.png" alt="Halal JAKIM"/></div>
 <div class="clip ov" id="ovt1" data-start="0.0" data-duration="4.0" data-track-index="2"><div class="txt" id="t1"><div class="lab">Cari foundation</div><div class="h">Yang <em>tutup cela</em> tapi ringan?</div><div class="s">Cuba Cream Powder Foundation Angel Edition</div></div></div>
 <div class="clip ov" id="ovt2" data-start="4.0" data-duration="4.1" data-track-index="2"><div class="txt" id="t2"><div class="lab">4 shade pilihan</div><div class="h">Padan <em>kulit anda</em></div><div class="s">White Fairy &middot; White Dolly &middot; Royal Edition &middot; Pinkish Pinkish</div></div></div>
 <div class="clip ov" id="ovt3" data-start="8.1" data-duration="3.3" data-track-index="2"><div class="txt" id="t3"><div class="lab">Perfect coverage</div><div class="h">Ringan, <em>touch up mudah</em></div><div class="s">Sebum control &middot; tekstur halus &amp; lembut</div></div></div>
 <div class="clip ov" id="ovt4" data-start="11.4" data-duration="3.6" data-track-index="2"><div class="txt" id="t4"><div class="lab">3 bahan utama</div><div class="h">3 bahan <em>istimewa</em></div><div class="s">Minyak kelapa dara &middot; Vitamin E &middot; Citrus Aurantium Dulcis</div></div></div>
 <div class="clip" id="end" data-start="15.0" data-duration="4.0" data-track-index="3">
 <img src="assets/02-pink-boxes-flatlay.jpg" alt="CHARMS Cream Powder Foundation"/>
+<div class="halal" id="eh"><img src="assets/10-logo-halal-jakim-crop.png" alt="Halal JAKIM"/></div>
 <div class="e1" id="e1">Jom Grab<br/>Sekarang!</div>
 <div class="e2" id="e2">Beli 2 harga lagi jimat</div>
 <div class="e3" id="e3">Jom Join Live</div>
@@ -66,6 +72,7 @@ document.querySelectorAll('.ov').forEach(function(el){
   tl.to(c, {opacity:0, y:-24, duration:0.25, ease:'power2.in'}, s + d - 0.28);
 });
 tl.fromTo('#vid',{scale:1.0},{scale:1.08,duration:4.0,ease:'none'},0);tl.fromTo('#im1',{scale:1.0},{scale:1.06,duration:4.3,ease:'none'},3.9);tl.fromTo('#im2',{scale:1.0},{scale:1.08,duration:3.4,ease:'none'},8.1);tl.fromTo('#vid2',{scale:1.0},{scale:1.06,duration:3.6,ease:'none'},11.4);
+tl.fromTo('#eh', {opacity:0, scale:0.6}, {opacity:1, scale:1, duration:0.5, ease:'back.out(2)'}, 15.0+0.4);
 tl.fromTo('#end', {opacity:0}, {opacity:1, duration:0.35, ease:'power2.out'}, 15.0);
 tl.fromTo('#e1', {opacity:0, scale:0.85}, {opacity:1, scale:1, duration:0.5, ease:'back.out(1.6)'}, 15.0+0.2);
 tl.fromTo('#e2', {opacity:0, y:40}, {opacity:1, y:0, duration:0.4, ease:'power3.out'}, 15.0+0.5);

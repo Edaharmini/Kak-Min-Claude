@@ -38,3 +38,7 @@ Talc, Microcrystalline Wax, Hydrolyzed Candelilla Wax, Beeswax, Butyrospermum Pa
 
 ## Fail
 `brand/charms/images/` 01–09 (nama fail menerangkan isi). `brand/charms/video/`: `demo-aplikasi-18s.mp4` (demo sapu di pipi/dagu, ada jeragat/cela di dagu pada awal), `produk-tangan-4s.mp4` (2 jar di tangan). Video asal tiada suara jelas (audio sangat perlahan) — dibuang.
+
+## Muzik & logo halal (arahan pengguna: muzik ikut syarat TikTok)
+- Muzik: `brand/charms/audio/bgm-original.m4a` — muzik asal yang dijana sendiri (`tools/make_music.py`), tiada sampel/lesen pihak ketiga. Model MusicGen tempatan berlesen bukan-komersial → jangan guna untuk iklan. Untuk akaun perniagaan TikTok, boleh juga ganti dengan lagu dari Commercial Music Library dalam apl.
+- Logo halal JAKIM: `brand/charms/images/10-logo-halal-jakim-crop.png` (dipotong daripada pek produk; MS 2200:2008). Mesti ada pada semua video.
