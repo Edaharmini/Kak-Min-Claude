@@ -17,4 +17,4 @@ Pek semasa = **balang (jar)**. Botol pump putih = pek lama. Jangan letak gambar/
 - Hanya petikan sebenar daripada gambar; jangan ubah makna. Wajib paparan "Pengalaman pengguna. Hasil berbeza-beza."
 - Guna: Nur Hidayah, Putri Natasya, suraya_nz, Eka (nada pengalaman peribadi).
 - Elak: Majrimah ("best product compare the others brand" = banding jenama lain); Glowwe ("mencerahkan", "tak perlu lagi pelembap & tabir suria" = dakwaan hasil/menggantikan produk lain); Norazian ("terbukti, berkesan"); Nurhayati ("instant glow", nada hype).
-- [SAHKAN] kebenaran/izin menggunakan nama & petikan setiap pemberi testimoni (terutama public figure) sebelum siar.
+- Izin: pengasas sahkan semua testimoni & data yang dibekalkan telah diluluskan untuk digunakan dalam video (Dis 2026). Tiada perlu [SAHKAN] izin lagi.

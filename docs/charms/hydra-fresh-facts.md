@@ -38,3 +38,6 @@ Label produk dalam poster (botol pam, label kuning): "Hydra Fresh Tinted Moistur
 - Tocopheryl Acetate (Vitamin E) – bahan anti-penuaan (wording poster; guna "antioksidan, membantu melindungi kulit").
 - Logo "Clinically Tested UTHM" pada poster [SAHKAN skop ujian sebelum dakwa].
 - Pengasas sahkan formula balang ada: Organic Aloe Vera, Minyak zaitun, Vitamin E.
+
+## Kelulusan data (pengasas, Dis 2026)
+Semua info, gambar, sijil, poster dan testimoni yang pengasas bekalkan telah diluluskan pengasas untuk digunakan dalam video. Tiada [SAHKAN] izin/sumber diperlukan untuk bahan tersebut.
