@@ -30,3 +30,11 @@ Label produk dalam poster (botol pam, label kuning): "Hydra Fresh Tinted Moistur
 
 ## Nota pek (disahkan pengasas)
 - Botol pump putih (poster Sunscreen Tips / IMG_0512) = pek LAMA. Hydra Fresh baru = balang (jar). Bahan Aloe Vera organik, Minyak zaitun, Vitamin E disahkan pengasas ADA dalam formula Hydra Fresh (balang).
+
+## Poster "Belum restock Hydra Fresh Tinted Moisturiser?" (brand-dna/hydra-images/poster-belum-restock-ingredients.jpg)
+- Bahan pelembap contoh: Butylene Glycol, Glycerin, Propylene Glycol, dan terutama aloe vera.
+- Produk 2 in 1: melembapkan + perlindungan daripada matahari.
+- Mengandungi SPF 50 (melindungi kulit daripada sinar UV); broad spectrum coverage.
+- Tocopheryl Acetate (Vitamin E) – bahan anti-penuaan (wording poster; guna "antioksidan, membantu melindungi kulit").
+- Logo "Clinically Tested UTHM" pada poster [SAHKAN skop ujian sebelum dakwa].
+- Pengasas sahkan formula balang ada: Organic Aloe Vera, Minyak zaitun, Vitamin E.

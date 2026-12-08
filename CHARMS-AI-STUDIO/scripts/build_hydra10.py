@@ -10,21 +10,25 @@ CROPS = f'{P}/docs-pages/crops'
 HOLD = 2.6
 # segments: (clip, start, end). hook=(text,end). caps=[(text,s,e)]. proof=(kind,payload,s,e). endcard=(s) ; cta flag
 V = {
- 1: dict(seg=[('2',0,7.2)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Melembapkan',2.6,4.2),('Melindungi',4.2,5.7),('Menyerikan',5.7,7.1)]),
+ 1: dict(seg=[('2',0,7.2)], hook=('1 produk.<br>3 fungsi.',2.6), caps=[('Melembapkan',2.6,3.7),('Melindungi',3.7,4.7),('Menyerikan',4.7,5.4)],
+         proof=('quote',['2 in 1. Mudah. Protect my skin.','Nur Hidayah'],'Pengalaman pengguna. Hasil berbeza-beza.',5.5,7.2)),
  2: dict(seg=[('1',0,7)], hook=('SPF50+<br>PA++++',2.6), caps=[('Perlindungan UV harian',2.6,4.9)],
          proof=('img','spf.jpg','Laporan SPF (in vitro) [SAHKAN]',5.0,7.0)),
  3: dict(seg=[('4',0,7.2)], hook=('Halal.<br>Dari Malaysia.',2.6), caps=[('Hydra Fresh daripada CHARMS',2.6,4.8)],
          proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',4.9,7.2)),
- 4: dict(seg=[('1',0,3),('4',3,7.2)], hook=('Rutin pagi?<br>Ringkaskan.',2.6), caps=[('Kurang langkah',2.6,4.2),('Sapukan 2 jari',4.2,5.6),('untuk wajah & leher',5.6,7.1)]),
+ 4: dict(seg=[('1',0,3),('4',3,7.2)], hook=('Rutin pagi?<br>Ringkaskan.',2.6), caps=[('Kurang langkah',2.6,3.7),('Sapukan 2 jari untuk wajah & leher',3.7,5.3)],
+         proof=('quote',['Tinted moisturiser is a yes! … easy to wear &amp; remove pula tu','Putri Natasya'],'Pengalaman pengguna. Hasil berbeza-beza.',5.4,7.2)),
  5: dict(seg=[('2',1,8.2)], hook=('Berwarna. Tapi<br>lebih dari itu.',2.6), caps=[],
          proof=('text',['Aloe Vera organik<span class="sb">membantu melembapkan kulit</span>','Minyak zaitun<span class="sb">membantu melembutkan kulit</span>','Vitamin E<span class="sb">antioksidan, membantu melindungi kulit</span>','Ferum oksida<span class="sb">warna tinted &amp; sokongan perlindungan cahaya nampak</span>'],'Bahan dalam Hydra Fresh',2.8,7.2)),
  6: dict(seg=[('4',0,4),('2',4,7.2)], hook=('Ringkaskan<br>rutin anda.',2.6), caps=[('Bukan sainsnya.',2.6,5.0)],
          proof=('text',['Dalam kajian 20 sukarelawan, tona kulit dilaporkan lebih cerah 3.23% dan kemerahan turun 5.75% (set produk CHARMS).'],'Sumber: J. Dermatologic Sci. &amp; Cosmetic Tech. 2025',5.2,7.2)),
- 7: dict(seg=[('1',0,7)], hook=('Sunscreen hanya<br>untuk pantai?',2.8), caps=[('Gunakan setiap hari',2.8,4.3),('Bukan bila panas je',4.3,5.6),('Sapu semula tiap 2–3 jam',5.6,6.9)]),
+ 7: dict(seg=[('1',0,7)], hook=('Sunscreen hanya<br>untuk pantai?',2.8), caps=[('Gunakan setiap hari',2.8,3.9),('Sapu semula tiap 2–3 jam',3.9,5.3)],
+         proof=('quote',['Dah try tinted moisturiser mmg best kulit basah je tak oily..','suraya_nz'],'Pengalaman pengguna. Hasil berbeza-beza.',5.4,7.2)),
  8: dict(seg=[('2',0,7.2)], hook=('Ferum oksida<br>dalam formula',2.8), caps=[('Sokongan perlindungan daripada cahaya nampak',2.8,5.4)],
          proof=('text',['Ferum oksida (iron oxides)','dalam formulasi berwarna menyokong perlindungan daripada cahaya nampak'],'Bahan',5.6,7.2)),
  9: dict(seg=[('1',0.2,1.4),('2',1.0,2.2),('4',0.5,1.7),('1',2.5,3.7),('2',4.0,5.2),('4',3.0,4.2)],
-         hook=('Hydra<br>Fresh',2.4), caps=[('SPF50+ PA++++',2.4,4.6),('Melembapkan • Melindungi • Menyerikan',4.6,7.1)]),
+         hook=('Hydra<br>Fresh',2.4), caps=[('SPF50+ PA++++',2.4,3.8),('Melembapkan • Melindungi • Menyerikan',3.8,5.3)],
+         proof=('quote',['Sekarang yakin dengan penggunaan Hydra Fresh Tinted Moisturiser','Eka'],'Pengalaman pengguna. Hasil berbeza-beza.',5.4,7.2)),
  10: dict(seg=[('4',0,7)], hook=('Cari<br>Hydra Fresh',2.6), caps=[('Berwarna • SPF50+ PA++++',2.6,5.4)],
          proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',5.6,7.0)),
 }
@@ -54,9 +58,11 @@ def page(n, d, T):
     pr = d.get('proof'); endstart = round(T-d.get('hold',HOLD), 2)
     if pr:
         kind,payload,label,s,e = pr
+        hdr='BUKTI'
         if kind=='img': body=f'<img src="assets/{payload}" alt="{label}">'
+        elif kind=='quote': hdr='KATA PENGGUNA'; body=f'<div class="ptxt"><p class="q">“{payload[0]}”</p><span class="sb">— {payload[1]}</span></div>'
         else: body='<div class="ptxt">'+''.join(f'<p>{x}</p>' for x in payload)+'</div>'
-        els.append(f'<div id="proof" class="clip pf" data-start="{s}" data-duration="{round(e-s,2)}" data-track-index="3"><div class="card" id="proofcard"><div class="ph">BUKTI</div>{body}<div class="pl">{label}</div></div></div>')
+        els.append(f'<div id="proof" class="clip pf" data-start="{s}" data-duration="{round(e-s,2)}" data-track-index="3"><div class="card" id="proofcard"><div class="ph">{hdr}</div>{body}<div class="pl">{label}</div></div></div>')
         js.append(f'tl.fromTo("#proofcard",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{s});tl.to("#proofcard",{{opacity:0,duration:0.15,ease:"power1.in"}},{round(e-0.17,2)});')
     cta = '<div class="cta"><b>SALE ONZZZ!</b><br>Check harga di link dekat bawah<br>Jom join LIVE Kak Min</div>' 
     els.append(f'<div id="end" class="clip en" data-start="{endstart}" data-duration="{round(T-endstart,2)}" data-track-index="4"><div class="scrim" id="endscrim"></div><div class="endbox" id="endbox"><img class="hj" src="assets/hydra.jpg" alt="CHARMS Hydra Fresh Tinted Moisturiser"><div class="tag">Hydra Fresh Tinted Moisturiser<br>SPF50+ PA++++</div>{cta}</div></div>')
@@ -74,7 +80,7 @@ def page(n, d, T):
 .card{background:#fff;border-radius:26px;padding:22px 26px;color:#1c1b19;text-align:center}
 .ph{font-weight:800;font-size:28px;letter-spacing:.2em;color:#555;margin-bottom:12px}
 .card img{display:block;width:100%;height:560px;object-fit:contain;background:#faf8f3}
-.ptxt{min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:14px}.ptxt p{font-weight:700;font-size:42px;line-height:1.15}.ptxt .sb{display:block;font-weight:400;font-size:28px;line-height:1.25;opacity:.85}
+.ptxt{min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:14px}.ptxt p{font-weight:700;font-size:42px;line-height:1.15}.ptxt .q{font-size:40px;font-weight:600}.ptxt .sb{display:block;font-weight:400;font-size:28px;line-height:1.25;opacity:.85}
 .pl{font-weight:600;font-size:32px;margin-top:14px;line-height:1.25}
 .en{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .scrim{position:absolute;left:0;top:0;width:1080px;height:1920px;background:rgba(24,20,14,.66)}
