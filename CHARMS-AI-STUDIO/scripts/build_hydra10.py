@@ -26,7 +26,7 @@ V = {
  9: dict(seg=[('1',0.2,1.3),('2',1.0,2.1),('4',0.5,1.6),('1',2.5,3.6),('2',4.0,5.1),('4',3.0,4.1),('1',5.0,6.1)],
          hook=('Hydra<br>Fresh',2.4), caps=[('SPF50+ PA++++',2.4,4.6),('Melembapkan • Melindungi • Menyerikan',4.6,7.5)]),
  10: dict(seg=[('4',0,7)], hook=('Cari<br>Hydra Fresh',2.6), caps=[('Berwarna • SPF50+ PA++++',2.6,5.4)],
-         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',5.6,7.0), cta=True),
+         proof=('img','halal.jpg','Sijil Halal [SAHKAN tarikh]',5.6,7.0), cta=True, hold=2.6),
 }
 def sh(*a): subprocess.run(a, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 def build_base(n, d, out):
@@ -51,15 +51,15 @@ def page(n, d, T):
     for i,(t,s,e) in enumerate(d['caps']):
         els.append(f'<div id="cap{i}" class="clip cp" data-start="{s}" data-duration="{round(e-s,2)}" data-track-index="2"><div class="box" id="capbox{i}">{t}</div></div>')
         js.append(f'tl.fromTo("#capbox{i}",{{opacity:0,y:24}},{{opacity:1,y:0,duration:0.22,ease:"power2.out"}},{s});tl.to("#capbox{i}",{{opacity:0,duration:0.12,ease:"power1.in"}},{round(e-0.14,2)});')
-    pr = d.get('proof'); endstart = round(T-HOLD, 2)
+    pr = d.get('proof'); endstart = round(T-d.get('hold',HOLD), 2)
     if pr:
         kind,payload,label,s,e = pr
         if kind=='img': body=f'<img src="assets/{payload}" alt="{label}">'
         else: body='<div class="ptxt">'+''.join(f'<p>{x}</p>' for x in payload)+'</div>'
         els.append(f'<div id="proof" class="clip pf" data-start="{s}" data-duration="{round(e-s,2)}" data-track-index="3"><div class="card" id="proofcard"><div class="ph">BUKTI</div>{body}<div class="pl">{label}</div></div></div>')
         js.append(f'tl.fromTo("#proofcard",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{s});tl.to("#proofcard",{{opacity:0,duration:0.15,ease:"power1.in"}},{round(e-0.17,2)});')
-    cta = '<div class="cta">Dapatkan di: [SAHKAN SALURAN]</div>' if d.get('cta') else ''
-    els.append(f'<div id="end" class="clip en" data-start="{endstart}" data-duration="{round(T-endstart,2)}" data-track-index="4"><div class="scrim" id="endscrim"></div><div class="endbox" id="endbox"><div class="logo">PLACEHOLDER-LOGO</div><div class="tag">Hydra Fresh Tinted Moisturiser<br>SPF50+ PA++++</div>{cta}</div></div>')
+    cta = '<div class="cta"><b>SALE ONZZZ!</b><br>Check harga di link dekat bawah<br>Jom join LIVE Kak Min</div>' if d.get('cta') else ''
+    els.append(f'<div id="end" class="clip en" data-start="{endstart}" data-duration="{round(T-endstart,2)}" data-track-index="4"><div class="scrim" id="endscrim"></div><div class="endbox" id="endbox"><img class="hj" src="assets/hydra.jpg" alt="CHARMS Hydra Fresh Tinted Moisturiser"><div class="tag">Hydra Fresh Tinted Moisturiser<br>SPF50+ PA++++</div>{cta}</div></div>')
     js.append(f'tl.fromTo("#endscrim",{{opacity:0}},{{opacity:1,duration:0.3,ease:"power1.out"}},{endstart});tl.fromTo("#endbox",{{opacity:0,y:24}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{round(endstart+0.1,2)});')
     js.append(f'tl.fromTo("#basewrap",{{scale:1}},{{scale:1.06,duration:{T},ease:"none"}},0);')
     css = '''*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
@@ -78,10 +78,11 @@ def page(n, d, T):
 .pl{font-weight:600;font-size:32px;margin-top:14px;line-height:1.25}
 .en{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .scrim{position:absolute;left:0;top:0;width:1080px;height:1920px;background:rgba(24,20,14,.66)}
-.endbox{position:absolute;left:150px;top:540px;width:660px;text-align:center;color:#fff}
+.endbox{position:absolute;left:150px;top:380px;width:630px;text-align:center;color:#fff}
 .logo{display:inline-block;border:4px dashed #fff;padding:30px 44px;font-weight:800;font-size:52px;letter-spacing:.04em}
-.tag{margin-top:40px;font-weight:700;font-size:44px;line-height:1.25}
-.cta{margin-top:36px;font-weight:700;font-size:40px;color:#fff;border-top:3px solid #fff;padding-top:24px}'''
+.hj{display:block;margin:0 auto;width:520px;height:362px;object-fit:cover;border-radius:22px}
+.tag{margin-top:28px;font-weight:700;font-size:36px;line-height:1.25}
+.cta{margin-top:30px;font-weight:700;font-size:36px;line-height:1.3;color:#fff;border-top:3px solid #fff;padding-top:22px}.cta b{font-size:58px;letter-spacing:.02em}'''
     return f'''<!doctype html>
 <html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="assets/gsap.min.js"></script><style>{css}</style></head><body>
@@ -97,12 +98,12 @@ if __name__ == '__main__':
         d = V[n]; out = f'{P}/composition/v{n:02d}'; os.makedirs(f'{out}/assets', exist_ok=True)
         shutil.copy(GSAP, f'{out}/assets/gsap.min.js')
         for f in ('spf.jpg','halal.jpg'): shutil.copy(f'{CROPS}/{f}', f'{out}/assets/{f}')
+        shutil.copy(f'{ROOT}/brand-dna/hydra-images/hydra-jar-crop.jpg', f'{out}/assets/hydra.jpg')
         T = round(sum(b-a for _,a,b in d['seg'])+d.get('hold',HOLD),2) if os.environ.get('PAGES_ONLY') else build_base(n, d, out)
         h = page(n, d, T)
         if os.environ.get('FINAL'):
             import re
             h = re.sub(r'\s*\[SAHKAN[^\]]*\]', '', h)
-            h = re.sub(r'<div class="cta">.*?</div>', '', h)
         open(f'{out}/index.html','w').write(h)
         json.dump({'name':f'hydra-v{n:02d}','private':True}, open(f'{out}/package.json','w'))
         print(f'v{n:02d} T={T}s')
